@@ -1,4 +1,6 @@
 [
+  {"title": "Please Be My Soul (bootleg)", "artist": "Ale demo", "year": 2026, "src": "tracks/ale_option2_mosquito.mp3"},
+  {"title": "Instrumental (bootleg)", "artist": "Ale demo", "year": 2026, "src": "tracks/ale_option1_mosquito.mp3"},
   {"title": "The Entertainer", "artist": "Scott Joplin", "year": 1902, "src": "tracks/entertainer_mosquito.mp3"},
   {"title": "In the Hall of the Mountain King", "artist": "Edvard Grieg", "year": 1875, "src": "tracks/mountain_king_mosquito.mp3"},
   {"title": "Ride of the Valkyries", "artist": "Richard Wagner", "year": 1870, "src": "tracks/valkyries_mosquito.mp3"},
