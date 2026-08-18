@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d0d1a">
+  <title>Radio Mosquito — l'unica radio che ti tiene sveglio 🦟</title>
+  <meta name="description" content="Radio Mosquito. Ogni hit come se fosse cantata da una zanzara. La radio più fastidiosa dell'estate.">
+  <meta property="og:title" content="Radio Mosquito 🦟">
+  <meta property="og:description" content="Ogni hit come se fosse cantata da una zanzara. In onda 24/7.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="night">
+    <div class="stars"></div>
+    <div class="cricket-hint">🌙 ~ 28°C · umido · perfetto per zanzare ~</div>
+  </div>
+
+  <div class="window">
+    <div class="pane pane-tl"></div><div class="pane pane-tr"></div>
+    <div class="pane pane-bl"></div><div class="pane pane-br"></div>
+    <div class="frame-h"></div><div class="frame-v"></div>
+
+    <div class="mesh"></div>
+
+    <main class="card">
+      <header>
+        <h1>Radio<br>Mosquito</h1>
+        <div class="freq">107.3 FM · <span class="on-air">● ON AIR</span></div>
+      </header>
+
+      <div class="spiral-wrap">
+        <button id="play" class="spiral" aria-label="play / pause">
+          <svg class="coil" viewBox="0 0 200 200" aria-hidden="true">
+            <path d="M100,100 m-4,0 a4,4 0 1,1 8,0 a8,8 0 1,1 -16,0 a12,12 0 1,1 24,0 a16,16 0 1,1 -32,0 a20,20 0 1,1 40,0 a24,24 0 1,1 -48,0 a28,28 0 1,1 56,0 a32,32 0 1,1 -64,0 a36,36 0 1,1 72,0 a40,40 0 1,1 -80,0 a44,44 0 1,1 88,0 a48,48 0 1,1 -96,0" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F4E04D"/>
+                <stop offset="1" stop-color="#F09030"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="smoke"></div>
+          <span class="glyph" id="playGlyph">▶</span>
+        </button>
+      </div>
+
+      <div class="now">
+        <div class="np-label">IN ONDA ORA</div>
+        <div class="np-title" id="npTitle">— Premi play, se hai coraggio —</div>
+        <div class="np-artist" id="npArtist"></div>
+      </div>
+
+      <div class="controls">
+        <button class="skip" id="skip" title="1 skip all'ora · usalo con giudizio">
+          🪰 schiaccia zanzara <span id="skipCount"></span>
+        </button>
+        <button class="share" id="share">✉️ manda una Zanz</button>
+      </div>
+
+      <div class="swat-counter">
+        Zanzare schiacciate: <span id="swatCount">0000</span>
+      </div>
+
+      <footer>
+        <p>Solo tracce di pubblico dominio. Zero morsi legali.</p>
+        <p class="tiny">non siamo responsabili per ronzii fantasma nelle orecchie · <a href="#" id="about">chi siamo</a></p>
+      </footer>
+    </main>
+
+    <!-- Zanz mascot -->
+    <div class="zanz" id="zanz">
+      <svg viewBox="0 0 120 100" width="120" height="100" aria-hidden="true">
+        <!-- wings -->
+        <ellipse class="wing wing-l" cx="45" cy="35" rx="22" ry="8" fill="#e8f3ff" opacity="0.7"/>
+        <ellipse class="wing wing-r" cx="75" cy="35" rx="22" ry="8" fill="#e8f3ff" opacity="0.7"/>
+        <!-- body -->
+        <ellipse cx="60" cy="55" rx="18" ry="10" fill="#2A2A35"/>
+        <!-- stripes -->
+        <path d="M45,53 Q60,50 75,53" stroke="#F4E04D" stroke-width="2" fill="none"/>
+        <path d="M45,58 Q60,55 75,58" stroke="#F4E04D" stroke-width="2" fill="none"/>
+        <!-- head -->
+        <circle cx="42" cy="52" r="9" fill="#2A2A35"/>
+        <!-- sunglasses -->
+        <rect x="34" y="49" width="14" height="6" rx="2" fill="#000"/>
+        <line x1="34" y1="52" x2="30" y2="51" stroke="#000" stroke-width="1.5"/>
+        <!-- proboscis -->
+        <line x1="34" y1="53" x2="26" y2="55" stroke="#2A2A35" stroke-width="1.5"/>
+        <!-- DJ headphones -->
+        <path d="M35,44 Q42,36 50,44" fill="none" stroke="#C73E1D" stroke-width="2"/>
+        <circle cx="35" cy="44" r="3" fill="#C73E1D"/>
+        <circle cx="50" cy="44" r="3" fill="#C73E1D"/>
+        <!-- legs -->
+        <line x1="55" y1="63" x2="52" y2="72" stroke="#2A2A35" stroke-width="1.5"/>
+        <line x1="60" y1="64" x2="60" y2="74" stroke="#2A2A35" stroke-width="1.5"/>
+        <line x1="65" y1="63" x2="68" y2="72" stroke="#2A2A35" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- Cursor follower mini-swarm (populated by JS) -->
+    <div id="swarm"></div>
+  </div>
+
+  <div class="modal" id="modalAbout">
+    <div class="modal-inner">
+      <h2>Che diavolo è?</h2>
+      <p><strong>Radio Mosquito</strong> è una radio web che manda solo classici (rigorosamente di pubblico dominio) pitchati di +18 semitoni con un filtro anti-basso e un boost tra 3-5 kHz. Risultato: ogni canzone suona come una zanzara che ti gira attorno alla testa alle 3 del mattino.</p>
+      <p>Serve a nulla. Non risolve nessun problema. Ti fa solo ridere (o piangere).</p>
+      <p>Costruita a Ferragosto 2026 da Ale, con Mia (Claude). Zero login, zero cookie, zero tracking. <a href="mailto:zanz@radiomosquito.com">zanz@radiomosquito.com</a></p>
+      <p class="tiny">Tracce: Grieg, Wagner, Rossini, Strauss (padre e figlio), Joplin, Denza. Tutti morti. Tutti pubblico dominio. Nessuno può fare causa.</p>
+      <button class="close" id="closeAbout">Chiudi la finestra</button>
+    </div>
+  </div>
+
+  <audio id="player" preload="none"></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>

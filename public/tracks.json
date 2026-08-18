@@ -1,0 +1,9 @@
+[
+  {"title": "The Entertainer", "artist": "Scott Joplin", "year": 1902, "src": "tracks/entertainer_mosquito.mp3"},
+  {"title": "In the Hall of the Mountain King", "artist": "Edvard Grieg", "year": 1875, "src": "tracks/mountain_king_mosquito.mp3"},
+  {"title": "Ride of the Valkyries", "artist": "Richard Wagner", "year": 1870, "src": "tracks/valkyries_mosquito.mp3"},
+  {"title": "Funiculì Funiculà", "artist": "Luigi Denza", "year": 1880, "src": "tracks/funiculi_mosquito.mp3"},
+  {"title": "Also sprach Zarathustra", "artist": "Richard Strauss", "year": 1896, "src": "tracks/zarathustra_mosquito.mp3"},
+  {"title": "William Tell Overture", "artist": "Gioachino Rossini", "year": 1829, "src": "tracks/william_tell_mosquito.mp3"},
+  {"title": "An der schönen blauen Donau", "artist": "Johann Strauss II", "year": 1866, "src": "tracks/blue_danube_mosquito.mp3"}
+]
